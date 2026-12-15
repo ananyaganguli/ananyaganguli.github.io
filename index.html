@@ -74,7 +74,8 @@
     .chapter::before { content: ""; position: absolute; left: -6px; top: 8px; width: 14px; height: 14px; border-radius: 50%; background: var(--paper); border: 2px solid var(--accent); }
     .chapter .when { font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
     .chapter h3 { font-family: var(--serif); font-size: 24px; font-weight: 600; margin: 4px 0 4px; }
-    .chapter .where { font-size: 15px; color: var(--soft); margin-bottom: 10px; }
+    .chapter .where { font-size: 15px; color: var(--soft); margin-bottom: 4px; }
+    .chapter .skills { font-size: 14px; font-style: italic; color: var(--accent); margin-bottom: 10px; }
     .chapter p { max-width: 680px; }
 
     .work { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
@@ -183,11 +184,12 @@
       .is-open .more-body { display: block; }
       .more-btn { display: inline-block; margin-top: 10px; font: inherit; font-size: 15px; font-weight: 600; color: var(--accent); background: none; border: none; padding: 4px 0; cursor: pointer; }
       .more-btn { align-self: flex-start; text-align: left; }
-      .chapter.is-open .where { margin-bottom: 10px; }
+      .chapter.is-open .skills { margin-bottom: 10px; }
       .more-btn::after { content: " +"; }
       .is-open .more-btn::after { content: " \2212"; }
       .chapter { padding-bottom: 30px; }
-      .chapter .where { margin-bottom: 0; }
+      .chapter .where { margin-bottom: 2px; }
+      .chapter .skills { margin-bottom: 0; }
       .story { padding: 26px; }
       .story .result { margin-top: 4px; }
       .work { gap: 16px; }
@@ -228,7 +230,7 @@
         <a href="#work" class="btn btn-main">See the work</a>
         <a href="#contact" class="btn btn-ghost">Get in touch</a>
       </div>
-      <p class="status"><span class="pill"><span class="dot"></span>Open to content, demand gen and growth marketing roles</span></p>
+      <p class="status"><span class="pill"><span class="dot"></span>Open to content-focused marketing roles</span></p>
     </div>
   </header>
 
@@ -237,7 +239,7 @@
       <h2>A few numbers I'm proud of</h2>
       <div class="numbers">
         <a class="num" href="#card-cpl"><strong>−70%</strong><span>Cost per lead, cut from <b class="hl">$1,150</b> to <b class="hl">$340</b> after I moved budget toward what converted</span><em class="see">See how →</em></a>
-        <a class="num" href="#card-partners"><strong>29%</strong><span>Conversion rate on a partner&#x27;s event leads, through a co-marketing program I ran</span><em class="see">See how →</em></a>
+        <a class="num" href="#card-partners"><strong>+20 to 30%</strong><span>More leads for a software partner from a co-branded YouTube campaign</span><em class="see">See how →</em></a>
         <a class="num" href="#ch-cadmakers"><strong>+42%</strong><span>Lead conversion rate over 18 months at a construction tech startup</span><em class="see">See how →</em></a>
         <a class="num" href="#ch-linkedin"><strong>86%</strong><span>Product adoption among existing customers in a pilot program, from a cold start</span><em class="see">See how →</em></a>
       </div>
@@ -253,7 +255,7 @@
         <div class="chapter">
           <p class="when">Chapter one · 2007 to 2014</p>
           <h3>The engineer</h3>
-          <p class="where">NIT Durgapur, then Mindtree in Bangalore</p><div class="more-body">
+          <p class="where">NIT Durgapur, then Mindtree in Bangalore</p><p class="skills">Front-end code, and how product teams think</p><div class="more-body">
           <p>I studied chemical engineering, then followed my curiosity into software and spent three years at Mindtree building user interfaces in HTML, CSS and JavaScript. I still use that grounding every week. When a product team explains their API, I can follow along, and I can build the landing page myself if I need to.</p>
         </div>
           <button class="more-btn" type="button" aria-expanded="false">Read this chapter</button>
@@ -261,7 +263,7 @@
         <div class="chapter">
           <p class="when">Chapter two · 2014 to 2017</p>
           <h3>Learning the language of buyers</h3>
-          <p class="where">MICA in Ahmedabad, then Sulekha.com in Chennai</p><div class="more-body">
+          <p class="where">MICA in Ahmedabad, then Sulekha.com in Chennai</p><p class="skills">Studying communication strategy, then starting out in digital marketing</p><div class="more-body">
           <p>I went back to school for management communication and came out running SEM, SEO and affiliate campaigns side by side. At Sulekha I brought cost per acquisition down 40%, and the work was shortlisted for a Think with Google case study.</p>
         </div>
           <button class="more-btn" type="button" aria-expanded="false">Read this chapter</button>
@@ -269,7 +271,7 @@
         <div class="chapter" id="ch-linkedin">
           <p class="when">Chapter three · 2017 to 2019</p>
           <h3>Thinking globally at LinkedIn</h3>
-          <p class="where">LinkedIn, Gurgaon: Business Development, then Marketing</p><div class="more-body"><p>I joined LinkedIn's business development team to work on search. I visited college campuses to run "Rock your profile" sessions, showing students how to get the most out of LinkedIn, and asked their colleges to link to LinkedIn's India job listings from their websites. Those links helped get LinkedIn India onto page one for 20 target keywords. Within the year I was signing video publishers across India and Southeast Asia, including Economic Times, Bloomberg Quint, ISB and Amity University, and helped launch LinkedIn's India video partners.</p>
+          <p class="where">LinkedIn, Gurgaon: Business Development, then Marketing</p><p class="skills">SEO, publisher partnerships, demand gen and events</p><div class="more-body"><p>I joined LinkedIn's business development team to work on search. I visited college campuses to run "Rock your profile" sessions, showing students how to get the most out of LinkedIn, and asked their colleges to link to LinkedIn's India job listings from their websites. Those links helped get LinkedIn India onto page one for 20 target keywords. Within the year I was signing video publishers across India and Southeast Asia, including Economic Times, Bloomberg Quint, ISB and Amity University, and helped launch LinkedIn's India video partners.</p>
           <p style="margin-top:12px">In 2018 I moved into marketing as an associate project manager. I planned demand gen, vertical and account-based programs with teams in North America, EMEA and APAC, and ran customer events like iMedia and NASSCOM. I cross-sold Sales Navigator to existing LinkedIn Marketing Solutions customers in a pilot program, grew its customer base 30% and took usage among them to 86%. Our team was named Top Performing Team, APAC.</p></div>
           
           <button class="more-btn" type="button" aria-expanded="false">Read this chapter</button>
@@ -277,7 +279,7 @@
         <div class="chapter">
           <p class="when">Chapter four · 2019 to 2020</p>
           <h3>Coming home to Kolkata</h3>
-          <p class="where">Tata Metaliks, corporate communications</p><div class="more-body">
+          <p class="where">Tata Metaliks, corporate communications</p><p class="skills">Agency management, social media marketing and customer advocacy</p><div class="more-body">
           <p>Back in Bengal, I worked with the agencies behind a Tata Group industrial brand. Organic social reach rose 56%, and the company's customer recommendation score reached 8.1 out of 10 for the first time.</p>
         </div>
           <button class="more-btn" type="button" aria-expanded="false">Read this chapter</button>
@@ -285,22 +287,22 @@
         <div class="chapter" id="ch-cadmakers">
           <p class="when">Chapter five · 2020 to 2022</p>
           <h3>A new country and a blank page</h3>
-          <p class="where">CadMakers, Vancouver</p><div class="more-body"><p>I moved to Canada and joined a construction tech startup where I owned the whole marketing budget and reported to the CEO. The first thing that surprised me was preconstruction, the idea that a project gets built digitally before any material hits the ground. I built go-to-market for two SaaS products from scratch, starting with competitive analysis and positioning research for cmBuilder, then its website in Webflow and a live-streamed launch. I learned construction from the people who do it, through customer interviews and long sessions with the product team.</p>
+          <p class="where">CadMakers, Vancouver</p><p class="skills">Positioning, product launches and a whole marketing budget</p><div class="more-body"><p>I moved to Canada and joined a construction tech startup where I owned the whole marketing budget and reported to the CEO. The first thing that surprised me was preconstruction, the idea that a project gets built digitally before any material hits the ground. I built go-to-market for two SaaS products from scratch, starting with competitive analysis, positioning and messaging for cmBuilder, then its website in Webflow and a live-streamed launch. I learned construction from the people who do it, through customer interviews and long sessions with the product team.</p>
           <p style="margin-top:12px">Settling into a completely new country turned out to be easier than I expected. People were accommodating, and it helped that Vancouver is a strikingly beautiful city to call home. I also went back to the classroom for a three-month digital marketing certification at BCIT, to see how the principles I knew played out in a Canadian market, and finished with 97%.</p></div>
           <button class="more-btn" type="button" aria-expanded="false">Read this chapter</button>
         </div>
         <div class="chapter">
           <p class="when">Chapter six · 2022 to 2026</p>
           <h3>Making payments make sense</h3>
-          <p class="where">Shift4, formerly Worldline North America</p><div class="more-body"><p>Payments is a regulated, technical business, which is a polite way of saying nobody reads about it for fun. The people reading our content ranged from finance leads to the IT admins who had to approve the software. I planned the content calendar and wrote for that whole range of readers, from PCI DSS 4.0 compliance guides to executive interviews. I also ghostwrote for members of the leadership team. On the demand side, every paid campaign I ran across Google, LinkedIn and Meta had a nurture sequence behind it in Marketo or Salesforce Marketing Cloud, and I used ZoomInfo intent data to help sales pick the accounts worth chasing.</p>
-          <p style="margin-top:12px">I owned SEO through two rebrands. The first, from Bambora to Worldline, meant rebuilding the whole website, and I was one of the three marketers who made that happen. The second took us to Shift4. Along the way I built automated workflows for our marketing campaigns, and set up AI agents connected to my email and our Monday boards, so I started each day with a prioritized list and the agent moved items along the board as I finished them. Sales usually asked for a fresh set of collateral with each feature release, and over my time there, feature usage rose 13%, qualified leads grew 15% year over year and closed leads grew 27%.</p></div>
+          <p class="where">Shift4, formerly Worldline North America</p><p class="skills">Content strategy, demand gen, sales enablement, partner marketing, automation and AI workflows</p><div class="more-body"><p>Payments is a regulated, technical business, which is a polite way of saying nobody reads about it for fun. The people reading our content ranged from finance leads to the IT admins who had to approve the software. I planned the content calendar and wrote for that whole range of readers, from PCI DSS 4.0 compliance guides to executive interviews. I also ghostwrote for members of the leadership team. On the demand side, every paid campaign I ran across Google, LinkedIn and Meta had a nurture sequence behind it in Marketo or Salesforce Marketing Cloud, and I used ZoomInfo intent data to help sales pick the accounts worth chasing.</p>
+          <p style="margin-top:12px">I owned SEO through two rebrands. The first, from Bambora to Worldline, meant rebuilding the whole website, and I was one of the three marketers who made that happen. The second took us to Shift4. Along the way I built automated workflows for our marketing campaigns, and set up AI agents connected to my email and our Monday boards, so I started each day with a prioritized list and the agent moved items along the board as I finished them. Sales usually asked for a fresh set of collateral with each feature release, so sales enablement became a regular part of my work. Over my time there, feature usage rose 13%, qualified leads grew 15% year over year and closed leads grew 27%.</p></div>
           <button class="more-btn" type="button" aria-expanded="false">Read this chapter</button>
         </div>
         <div class="chapter">
           <p class="when">Chapter seven · 2026 to now</p>
           <h3>Building a brand from the first word</h3>
-          <p class="where">Marketing consultant, early-stage AI startup</p><div class="more-body"><p>A friend co-founded an AI startup and asked if I'd help them figure out how to talk about it. The product is a shared thinking workspace for small teams, which sounds simple until you try to explain why someone should switch to it. I've been shaping the positioning and brand voice, and working out how to grow through content instead of paid ads, including making sure it shows up when people ask AI tools for recommendations.</p></div>
-          <p class="callout"><span class="dot"></span><span>I'm looking for my next full-time role in content, demand gen or growth marketing, ideally on a team where the people writing the content can see how it performs.</span></p>
+          <p class="where">Marketing consultant, early-stage AI startup</p><p class="skills">Positioning, brand voice and content for AI search</p><div class="more-body"><p>A friend co-founded an AI startup and asked if I'd help them figure out how to talk about it. The product is a shared thinking workspace for small teams, which sounds simple until you try to explain why someone should switch to it. I've been shaping the positioning, messaging and brand voice, and working out how to grow through content instead of paid ads, including making sure it shows up when people ask AI tools for recommendations.</p></div>
+          <p class="callout"><span class="dot"></span><span>I'm looking for my next full-time role in marketing, ideally one with content at its heart, on a team where the people writing the content can see how it performs.</span></p>
           <button class="more-btn" type="button" aria-expanded="false">Read this chapter</button>
         </div>
       </div>
@@ -400,7 +402,7 @@
   <section class="belief">
     <div class="wrap">
       <p class="eyebrow">Something I believe</p>
-      <blockquote>I think most B2B case studies are too polite. The customer quote says everything went smoothly, and nobody believes it. I'd rather show the messy middle, the week the integration broke and how the team fixed it, because that's the part a buyer is actually trying to picture.</blockquote>
+      <blockquote>A case study where everything went smoothly is hard to believe. I'd rather show the messy middle, the week the integration broke and how the team fixed it, because that's the part a buyer is actually trying to picture.</blockquote>
     </div>
   </section>
 
