@@ -179,8 +179,17 @@
     .start-here .start-intro { color: var(--soft); font-size: 16px; margin: 0 0 4px; }
     .piece .behind { font-size: 15.5px; color: var(--ink); max-width: 760px; margin-top: 8px; }
     .piece .behind span { font-style: italic; color: var(--accent); font-weight: 600; }
-    .consulting .offer { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0; padding: 0; list-style: none; }
-    .consulting .offer li { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font-size: 15px; color: var(--ink); }
+    .offer-box { margin: 26px 0; }
+    .offer-label { font-size: 13px !important; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent) !important; margin: 0 0 10px; }
+    .consulting .offer { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 36px; margin: 0; padding: 0; list-style: none; max-width: 820px; }
+    .consulting .offer li { position: relative; padding-left: 18px; font-size: 17px; color: var(--ink); }
+    .consulting .offer li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+    .offer-box:not(.is-open) .offer li:nth-child(n+7) { display: none; }
+    .offer-box:not(.is-open) .offer-more { display: none; }
+    .consulting p.offer-more { margin: 16px 0 0; font-size: 16px; }
+    .offer-btn { margin-top: 12px; font: inherit; font-size: 15px; font-weight: 600; color: var(--accent); background: none; border: none; padding: 4px 0; cursor: pointer; }
+    .offer-btn::after { content: " +"; } .offer-box.is-open .offer-btn::after { content: " \2212"; }
+    @media (max-width: 640px) { .consulting .offer { grid-template-columns: 1fr; } .offer-box:not(.is-open) .offer li:nth-child(n+4) { display: none; } }
     .consulting p { max-width: 760px; font-size: 18px; color: var(--soft); }
     @media (max-width: 560px) { .start-here { padding: 20px 18px 4px; } }
     .offclock p { max-width: 760px; font-size: 18px; color: var(--soft); }
@@ -221,7 +230,7 @@
     .hero .wrap { position: relative; z-index: 1; }
     #snow { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
     .hol-note { margin-top: 14px; font-size: 15px; color: var(--soft); font-style: italic; }
-    .hero .hol-note { color: #2f6b4f; }
+    .hero .hol-note { color: var(--accent); }
     .contact p.hol-note { margin: -14px auto 26px; font-size: 16px; color: var(--accent); }
     html.holiday .avatar { position: relative; box-shadow: 0 0 0 3px var(--paper); }
     @keyframes twinkle { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
@@ -261,7 +270,7 @@
         <a href="#contact" class="btn btn-ghost">Get in touch</a>
         <a href="Ananya-Ganguli-Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost">Resume (PDF)</a>
       </div>
-      <p class="status"><span class="pill"><span class="dot"></span>Open to content-focused marketing roles</span></p>
+      <p class="status"><span class="pill"><span class="dot"></span>Open to content-focused marketing roles and consulting projects</span></p>
       <p class="hol hol-note">Wrapping up 2026 and ready for the next chapter. Happy holidays!</p>
     </div>
   </header>
@@ -334,7 +343,7 @@
           <p class="when">Chapter seven · 2026 to now</p>
           <h3>Building a brand from the first word</h3>
           <p class="where">Marketing consultant, early-stage AI startup</p><p class="skills">Positioning, brand voice and content for AI search</p><div class="more-body"><p>A friend co-founded an AI startup and asked if I'd help them figure out how to talk about it. The product is a shared thinking workspace for small teams, which sounds simple until you try to explain why someone should switch to it. I've been shaping the positioning, messaging and brand voice, and working out how to grow through content instead of paid ads, including making sure it shows up when people ask AI tools for recommendations.</p></div>
-          <p class="callout"><span class="dot"></span><span>I'm looking for my next full-time role in marketing, ideally one with content at its heart, on a team where the people writing the content can see how it performs.</span></p>
+          <p class="callout"><span class="dot"></span><span>I'm looking for my next role in marketing, ideally one with content at its heart, on a team where the people writing the content can see how it performs. I'm also open to the odd consulting project along the way.</span></p>
           <button class="more-btn" type="button" aria-expanded="false">Read this chapter</button>
         </div>
       </div>
@@ -635,9 +644,12 @@
     <div class="wrap">
       <h2>Working on something that needs the right words?</h2>
       <p>Right now I'm consulting for one early-stage startup, helping them work out how to talk about what they've built. If your team needs the same kind of help, I'd love to hear about it, especially if you're working on climate.</p>
-      <ul class="offer">
-        <li>Positioning and messaging</li><li>Brand tone of voice</li><li>Website and product copy</li><li>Content and blog strategy, including for AI answer engines</li><li>Case studies and customer stories</li><li>Pitch documents and video scripts</li>
-      </ul>
+      <div class="offer-box" id="offer-box">
+        <p class="offer-label">Things I've helped teams with</p>
+        <ul class="offer"><li>Positioning and messaging</li><li>Brand tone of voice</li><li>Website and product copy</li><li>Content and blog strategy, including for AI answer engines</li><li>Case studies and customer stories</li><li>Executive ghostwriting and thought leadership</li><li>Product launches and go-to-market</li><li>Sales enablement and collateral</li><li>Partner and co-marketing campaigns</li><li>Email nurture and marketing automation</li><li>SEO, including through a full website rebuild</li><li>Pitch documents and video scripts</li></ul>
+        <p class="offer-more">If you need something that isn't on the list, ask anyway. There's a good chance I can help.</p>
+        <button class="offer-btn" type="button" aria-expanded="false" aria-controls="offer-box"></button>
+      </div>
       <p>Most projects start with long conversations with the people who know the product best, and end with words your team can use straight away.</p>
       <div class="cta"><a href="mailto:ana.nh3@gmail.com?subject=Consulting%20enquiry" class="btn btn-main">Tell me about your project →</a></div>
     </div>
@@ -751,6 +763,18 @@
     }
     requestAnimationFrame(tick);
   })();
+})();
+</script>
+<script>
+(function () {
+  var box = document.getElementById('offer-box'); if (!box) return;
+  var btn = box.querySelector('.offer-btn'), total = box.querySelectorAll('.offer li').length;
+  function label() {
+    var shown = window.matchMedia('(max-width: 640px)').matches ? 3 : 6;
+    btn.textContent = box.classList.contains('is-open') ? 'Show less' : 'Show ' + (total - shown) + ' more';
+  }
+  btn.addEventListener('click', function () { var o = box.classList.toggle('is-open'); btn.setAttribute('aria-expanded', o ? 'true' : 'false'); label(); });
+  window.addEventListener('resize', label); label();
 })();
 </script>
 <script data-goatcounter="https://ananyag26.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
