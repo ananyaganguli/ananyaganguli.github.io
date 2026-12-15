@@ -15,6 +15,7 @@
   <meta property="og:image:alt" content="Ananya Ganguli, B2B marketer and corporate storyteller: I turn complicated products into stories people act on.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ananyaganguli.github.io/preview.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2732%27 fill=%27%23b8432f%27/%3E%3Ctext x=%2732%27 y=%2742%27 text-anchor=%27middle%27 font-family=%27Georgia,serif%27 font-size=%2728%27 font-weight=%27700%27 fill=%27%23fffaf6%27%3EAG%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -163,7 +164,7 @@
     a.num { text-decoration: none; color: inherit; display: flex; flex-direction: column; transition: transform .15s, box-shadow .15s, border-color .15s; }
     a.num:hover, a.num:focus-visible { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(29,26,23,.08); border-color: var(--accent-soft); }
     .num .see { margin-top: auto; padding-top: 12px; font-style: normal; font-size: 14px; font-weight: 600; color: var(--accent); }
-    #card-cpl, #card-partners, #ch-cadmakers, #ch-linkedin, #piece-isv { scroll-margin-top: 110px; }
+    #card-cpl, #card-partners, #ch-cadmakers, #ch-linkedin, #ch-shift4, #piece-isv, #consulting, #start-here { scroll-margin-top: 110px; }
     .flash { animation: flash 1.6s ease; }
     @keyframes flash { 0%, 40% { box-shadow: 0 0 0 4px var(--accent-soft); background-color: #fff7f3; } 100% { box-shadow: 0 0 0 0 transparent; } }
     .group-note { color: var(--soft); font-size: 15px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; margin: 0 4px 6px; }
@@ -172,6 +173,16 @@
     .intro-row .eyebrow { margin: 0; }
     .avatar { flex-shrink: 0; width: 68px; height: 68px; border-radius: 50%; background: #f6e4dc url(avatar.jpg) center / cover no-repeat; background-blend-mode: multiply; box-shadow: 0 0 0 3px var(--paper), 0 0 0 5px var(--accent-soft); user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
     @media (max-width: 560px) { .avatar { width: 56px; height: 56px; } .intro-row { gap: 14px; } }
+
+    .start-here { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 14px; padding: 26px 28px 8px; margin: 8px 0 26px; }
+    .start-here .label { font-family: var(--serif); font-size: 24px; font-weight: 600; color: var(--ink); margin: 0 0 6px; }
+    .start-here .start-intro { color: var(--soft); font-size: 16px; margin: 0 0 4px; }
+    .piece .behind { font-size: 15.5px; color: var(--ink); max-width: 760px; margin-top: 8px; }
+    .piece .behind span { font-style: italic; color: var(--accent); font-weight: 600; }
+    .consulting .offer { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0; padding: 0; list-style: none; }
+    .consulting .offer li { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font-size: 15px; color: var(--ink); }
+    .consulting p { max-width: 760px; font-size: 18px; color: var(--soft); }
+    @media (max-width: 560px) { .start-here { padding: 20px 18px 4px; } }
     .offclock p { max-width: 760px; font-size: 18px; color: var(--soft); }
     .more-btn { display: none; }
     .mnav { display: none; }
@@ -230,11 +241,12 @@
         <li><a href="#work">Work</a></li>
         <li><a href="#approach">Approach</a></li>
         <li><a href="#writing">Writing</a></li>
+        <li><a href="#consulting">Consulting</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
     <div class="mnav">
-      <a href="#story">My story</a><a href="#work">Work</a><a href="#approach">Approach</a><a href="#writing">Writing</a><a href="#contact">Contact</a>
+      <a href="#story">My story</a><a href="#work">Work</a><a href="#approach">Approach</a><a href="#writing">Writing</a><a href="#consulting">Consulting</a><a href="#contact">Contact</a>
     </div>
   </nav>
 
@@ -247,6 +259,7 @@
       <div class="cta">
         <a href="#work" class="btn btn-main">See the work</a>
         <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        <a href="Ananya-Ganguli-Resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost">Resume (PDF)</a>
       </div>
       <p class="status"><span class="pill"><span class="dot"></span>Open to content-focused marketing roles</span></p>
       <p class="hol hol-note">Wrapping up 2026 and ready for the next chapter. Happy holidays!</p>
@@ -259,8 +272,8 @@
       <div class="numbers">
         <a class="num" href="#card-cpl"><strong>−70%</strong><span>Cost per lead, cut from <b class="hl">$1,150</b> to <b class="hl">$340</b> after I moved budget toward what converted</span><em class="see">See how →</em></a>
         <a class="num" href="#card-partners"><strong>+20 to 30%</strong><span>More leads for a software partner from a co-branded YouTube campaign</span><em class="see">See how →</em></a>
-        <a class="num" href="#ch-cadmakers"><strong>+42%</strong><span>Lead conversion rate over 18 months at a construction tech startup</span><em class="see">See how →</em></a>
-        <a class="num" href="#ch-linkedin"><strong>86%</strong><span>Product adoption among existing customers in a pilot program, from a cold start</span><em class="see">See how →</em></a>
+        <a class="num" href="#card-cpl"><strong>+42%</strong><span>Lead conversion rate up 42% over 18 months at a construction tech startup</span><em class="see">See how →</em></a>
+        <a class="num" href="#ch-shift4"><strong>+27%</strong><span>Growth in closed leads during my time at a payments company</span><em class="see">See how →</em></a>
       </div>
     </div>
   </section>
@@ -310,7 +323,7 @@
           <p style="margin-top:12px">Settling into a completely new country turned out to be easier than I expected. People were accommodating, and it helped that Vancouver is a strikingly beautiful city to call home. I also went back to the classroom for a three-month digital marketing certification at BCIT, to see how the principles I knew played out in a Canadian market, and finished with 97%.</p></div>
           <button class="more-btn" type="button" aria-expanded="false">Read this chapter</button>
         </div>
-        <div class="chapter">
+        <div class="chapter" id="ch-shift4">
           <p class="when">Chapter six · 2022 to 2026</p>
           <h3>Making payments make sense</h3>
           <p class="where">Shift4, formerly Worldline North America</p><p class="skills">Content strategy, demand gen, sales enablement, partner marketing, automation and AI workflows</p><div class="more-body"><p>Payments is a regulated, technical business, which is a polite way of saying nobody reads about it for fun. The people reading our content ranged from finance leads to the IT admins who had to approve the software. I planned the content calendar and wrote for that whole range of readers, from PCI DSS 4.0 compliance guides to executive interviews. I also ghostwrote for members of the leadership team. On the demand side, every paid campaign I ran across Google, LinkedIn and Meta had a nurture sequence behind it in Marketo or Salesforce Marketing Cloud, and I used ZoomInfo intent data to help sales pick the accounts worth chasing.</p>
@@ -335,17 +348,6 @@
 
       <div class="work">
         <article class="story">
-          <span class="tag">Go-to-market</span>
-          <h3>Finding a voice for an early-stage AI startup</h3>
-          <div class="more-body"><p><span class="label">The problem.</span> A new AI workspace for teams, up against bigger, better-known tools, that needs people to find it through content rather than paid ads.</p>
-          <p><span class="label">What I did.</span> As a consultant, I'm building the go-to-market and content strategy from the ground up: a brand tone of voice guide, copy for the company and product websites, a blog strategy planned for Google and AI answer engines, a pitch document and a product video script.</p>
-          </div>
-          <p class="result">Content strategy, brand voice and website copy in place</p>
-        
-          <button class="more-btn" type="button" aria-expanded="false">How I did it</button>
-        </article>
-
-        <article class="story">
           <span class="tag">Customer story</span>
           <h3>Three days of planning, down to four hours</h3>
           <div class="more-body"><p><span class="label">The problem.</span> I needed to create content that helped prove cmBuilder worked on real job sites, and I had no construction background, which is a bold way to start a construction case study.</p>
@@ -356,7 +358,6 @@
         
           <button class="more-btn" type="button" aria-expanded="false">How I did it</button>
         </article>
-
         <article class="story" id="card-partners">
           <span class="tag">Partner marketing</span>
           <h3>Giving software partners the marketing muscle they lacked</h3>
@@ -367,7 +368,6 @@
           <a class="more" href="mailto:ana.nh3@gmail.com?subject=Request%3A%20Partner%20marketing%20case%20study%20(PDF)">Request the case study (PDF) →</a>
           <button class="more-btn" type="button" aria-expanded="false">How I did it</button>
         </article>
-
         <article class="story" id="card-cpl">
           <span class="tag">Performance marketing</span>
           <h3>Cutting cost per lead by 70%</h3>
@@ -378,7 +378,6 @@
         
           <button class="more-btn" type="button" aria-expanded="false">How I did it</button>
         </article>
-
         <article class="story">
           <span class="tag">Executive content</span>
           <h3>Writing in an executive's voice</h3>
@@ -390,6 +389,20 @@
         
           <button class="more-btn" type="button" aria-expanded="false">How I did it</button>
         </article>
+        <article class="story">
+          <span class="tag">Go-to-market</span>
+          <h3>Finding a voice for an early-stage AI startup</h3>
+          <div class="more-body"><p><span class="label">The problem.</span> A new AI workspace for teams, up against bigger, better-known tools, that needs people to find it through content rather than paid ads.</p>
+          <p><span class="label">What I did.</span> As a consultant, I'm building the go-to-market and content strategy from the ground up: a brand tone of voice guide, copy for the company and product websites, a blog strategy planned for Google and AI answer engines, a pitch document and a product video script.</p>
+          </div>
+          <p class="result">Content strategy, brand voice and website copy in place</p>
+        
+          <button class="more-btn" type="button" aria-expanded="false">How I did it</button>
+        </article>
+
+
+
+
       </div>
     </div>
   </section>
@@ -438,14 +451,33 @@
         <button class="filter" type="button" data-filter="gated" aria-pressed="false">PDF on request (16)</button>
       </div>
             <div class="piece-groups">
-        <details class="piece-group">
-          <summary><h3 class="label">Case studies and customer stories</h3><span class="count">5 pieces</span><span class="chev" aria-hidden="true"></span></summary>
+        <div class="piece-group start-here" id="start-here">
+          <h3 class="label">Start here</h3>
+          <p class="start-intro">Short on time? Start with these three, plus a little about how each one came together.</p>
           <ul class="piece-list">
           <li class="piece" data-status="live">
             <a class="piece-title" href="https://www.cadmakers.com/insights/haycon-reduces-3-day-site-logistics-planning-cycles-to-under-4-hours-with-rapid-4d-simulation-using-cmbuilder-io" target="_blank" rel="noopener">Haycon Reduces 3-Day Site Logistics Planning Cycles to Under 4 Hours<span aria-hidden="true" class="arrow"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
             <span class="tags"><span class="tag">CadMakers · Case study</span><span class="tag tag-live">Live online</span></span>
             <p class="piece-desc">How Haycon used cmBuilder on a Boston mass-timber project: the challenge, the solution, a client quote and measurable results.</p>
+            <p class="behind"><span>Behind the piece:</span> I started with zero construction background, which is a bold way to begin a construction case study. So before writing a word, I learned to think like a general contractor through customer interviews and long sessions with our product team, picking up the jargon one term at a time. It&#x27;s still the piece I&#x27;m proudest of.</p>
           </li>
+          <li class="piece" data-status="gated">
+            <span class="piece-title">How L&amp;T Technology Services Used LinkedIn Campaigns to Build a $35 Million Sales Funnel</span>
+            <span class="tags"><span class="tag">LinkedIn · Customer case study</span><span class="tag tag-gated">PDF on request</span></span>
+            <p class="piece-desc">Published by LinkedIn in 2018. I wrote it with the L&amp;T Technology Services team: how they reached Director-level buyers in North America and Europe, generating 2,500+ leads at a $39.93 cost per lead and a sales funnel of about $35 million.</p>
+            <p class="behind"><span>Behind the piece:</span> This one started as a nomination from a sales rep who knew a good story when they saw one. I worked with the L&amp;T Technology Services team to dig out the specifics behind the results, from the buyers they targeted to the numbers that made it worth publishing.</p>
+          </li>
+          <li class="piece" data-status="live">
+            <a class="piece-title" href="https://web.archive.org/web/20260122102032/https://worldline.com/en-ca/home/main-navigation/resources/blogs/getting-to-know-justin-passalaqua-ceo-of-worldline-north-america" target="_blank" rel="noopener">Getting to Know Justin Passalaqua, CEO of Worldline North America<span aria-hidden="true" class="arrow"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+            <span class="tags"><span class="tag">Worldline · Executive interview</span><span class="tag tag-live">Live online</span><span class="tag">Archived copy</span></span>
+            <p class="piece-desc">An interview I conducted and wrote on the CEO&#x27;s career path, leadership and vision, balancing substance with personality.</p>
+            <p class="behind"><span>Behind the piece:</span> To prepare, I read more CEO interviews than any one person should. The ones I liked best sounded like a conversation, so I shaped mine that way, around the business points we wanted to cover. The goal was for people who already knew Justin to feel closer to him, and for people who didn&#x27;t to get curious about him and about Worldline.</p>
+          </li>
+          </ul>
+        </div>
+        <details class="piece-group">
+          <summary><h3 class="label">Case studies and customer stories</h3><span class="count">3 pieces</span><span class="chev" aria-hidden="true"></span></summary>
+          <ul class="piece-list">
           <li class="piece" data-status="live">
             <a class="piece-title" href="https://www.cadmakers.com/insights/8g-solutions-chooses-cmexe-io-to-enhance-their-lean-project-delivery" target="_blank" rel="noopener">8G Solutions Chooses cmExe.io to Enhance their Lean Project Delivery<span aria-hidden="true" class="arrow"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
             <span class="tags"><span class="tag">CadMakers · Customer story</span><span class="tag tag-live">Live online</span></span>
@@ -461,21 +493,11 @@
             <span class="tags"><span class="tag">Worldline · Partner case studies</span><span class="tag tag-gated">PDF on request</span></span>
             <p class="piece-desc">Three short stories on how ISV partners used the Partner Marketing Program to grow leads and revenue.</p>
           </li>
-          <li class="piece" data-status="gated">
-            <span class="piece-title">How L&amp;T Technology Services Used LinkedIn Campaigns to Build a $35 Million Sales Funnel</span>
-            <span class="tags"><span class="tag">LinkedIn · Customer case study</span><span class="tag tag-gated">PDF on request</span></span>
-            <p class="piece-desc">Published by LinkedIn in 2018. I wrote it with the L&amp;T Technology Services team: how they reached Director-level buyers in North America and Europe, generating 2,500+ leads at a $39.93 cost per lead and a sales funnel of about $35 million.</p>
-          </li>
         </ul>
         </details>
         <details class="piece-group">
-          <summary><h3 class="label">Executive and thought leadership</h3><span class="count">3 pieces</span><span class="chev" aria-hidden="true"></span></summary>
+          <summary><h3 class="label">Executive and thought leadership</h3><span class="count">2 pieces</span><span class="chev" aria-hidden="true"></span></summary>
           <ul class="piece-list">
-          <li class="piece" data-status="live">
-            <a class="piece-title" href="https://web.archive.org/web/20260122102032/https://worldline.com/en-ca/home/main-navigation/resources/blogs/getting-to-know-justin-passalaqua-ceo-of-worldline-north-america" target="_blank" rel="noopener">Getting to Know Justin Passalaqua, CEO of Worldline North America<span aria-hidden="true" class="arrow"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-            <span class="tags"><span class="tag">Worldline · Executive interview</span><span class="tag tag-live">Live online</span><span class="tag">Archived copy</span></span>
-            <p class="piece-desc">An interview I conducted and wrote on the CEO&#x27;s career path, leadership and vision, balancing substance with personality.</p>
-          </li>
           <li class="piece" data-status="gated">
             <span class="piece-title">Humanizing Payments in the Age of AI</span>
             <span class="tags"><span class="tag">Worldline · Thought leadership</span><span class="tag tag-gated">PDF on request</span></span>
@@ -605,7 +627,19 @@
   <section id="off-the-clock" class="offclock">
     <div class="wrap">
       <h2>Off the clock</h2>
-      <p>Most days, you'll find me with a book, a cup of coffee or tea and a half-finished crossword, dancing my way through a workout, or planning where to eat or travel next. I like to always be learning something, and right now it's Korean, so I can follow K-dramas and BTS without subtitles. I'll watch almost any film, and I try to stop and say hello to every cat and/or dog I pass. At home or away, I'm drawn to plays, concerts, museums and walking tours, anything that tells me the history of a place and the people in it. I like knowing how things work and why people love what they love, which is probably why storytelling feels more like a way of thinking to me than a job skill.</p>
+      <p>Most days, you'll find me with a book or working through LinkedIn puzzles and NYT Games, with a cup of tea, coffee or hot chocolate, depending on the day. I'm always digging up new music for a collection that's getting more eclectic by the month, and you might catch me dancing my way through a workout or planning where to eat or travel next. I like to always be learning something, and right now it's Korean, so I can follow K-dramas and BTS without subtitles. I'll watch almost any film, and I try to stop and say hello to every cat and/or dog I pass. At home or away, I'm drawn to plays, concerts, museums and walking tours, anything that tells me the story of a place and its people. Which is probably why storytelling feels more like a way of thinking to me than a job skill.</p>
+    </div>
+  </section>
+
+  <section id="consulting" class="consulting">
+    <div class="wrap">
+      <h2>Working on something that needs the right words?</h2>
+      <p>Right now I'm consulting for one early-stage startup, helping them work out how to talk about what they've built. If your team needs the same kind of help, I'd love to hear about it, especially if you're working on climate.</p>
+      <ul class="offer">
+        <li>Positioning and messaging</li><li>Brand tone of voice</li><li>Website and product copy</li><li>Content and blog strategy, including for AI answer engines</li><li>Case studies and customer stories</li><li>Pitch documents and video scripts</li>
+      </ul>
+      <p>Most projects start with long conversations with the people who know the product best, and end with words your team can use straight away.</p>
+      <div class="cta"><a href="mailto:ana.nh3@gmail.com?subject=Consulting%20enquiry" class="btn btn-main">Tell me about your project →</a></div>
     </div>
   </section>
 
@@ -719,5 +753,6 @@
   })();
 })();
 </script>
+<script data-goatcounter="https://ananyag26.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
