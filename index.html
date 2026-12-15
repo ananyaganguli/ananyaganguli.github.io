@@ -239,6 +239,22 @@
     @media (prefers-reduced-motion: reduce) { .avatar .bulb { animation: none; opacity: .85; } }
   </style>
 <script>(function(){ if (new Date() < new Date(2027, 0, 3)) document.documentElement.classList.add('holiday'); })();</script>
+  <style>
+    /* Type scale clean-up: intro 18/17, body 17/16, small notes 15 */
+    .section-intro, .portfolio-head p, .offclock p, .consulting p, .contact p { font-size: 18px; }
+    .chapter p, .story p, .step p, .piece-desc, .piece .behind, .callout, .consulting p.offer-more { font-size: 17px; }
+    .consulting .offer li { font-size: 18px; }
+    .story p.result { font-size: 15px; }
+    .hol-note, .contact p.hol-note, .group-note, .start-here .start-intro { font-size: 15px; }
+    .story h3, .step h3, .start-here .label, .chapter h3 { font-weight: 600; }
+    .consulting .offer { align-items: start; max-width: 1000px; }
+    @media (max-width: 820px) {
+      .section-intro, .portfolio-head p, .offclock p, .consulting p, .contact p, .consulting .offer li { font-size: 17px; }
+      .chapter p, .story p, .step p, .piece-desc, .piece .behind, .callout, .consulting p.offer-more { font-size: 16px; }
+      .story p.result { font-size: 15px; }
+      .hol-note, .contact p.hol-note, .group-note, .start-here .start-intro { font-size: 15px; }
+    }
+  </style>
 </head>
 <body>
 
