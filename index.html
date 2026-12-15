@@ -202,6 +202,22 @@
       .numbers { gap: 12px; }
     }
   </style>
+  <style>
+    /* Holiday touch: shown only until Jan 3, 2027 */
+    .hol { display: none; }
+    html.holiday .hol { display: block; }
+    .hero { position: relative; overflow: hidden; }
+    .hero .wrap { position: relative; z-index: 1; }
+    #snow { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+    .hol-note { margin-top: 14px; font-size: 15px; color: var(--soft); font-style: italic; }
+    .contact p.hol-note { margin: -14px auto 26px; font-size: 16px; }
+    html.holiday .avatar { position: relative; box-shadow: 0 0 0 3px var(--paper); }
+    @keyframes twinkle { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+    .avatar .bulb { position: absolute; left: 50%; top: 50%; width: 5px; height: 5px; margin: -2.5px 0 0 -2.5px; border-radius: 50%; background: #e9b44c; box-shadow: 0 0 4px #f3d27a; animation: twinkle 2.4s ease-in-out infinite; pointer-events: none; }
+    .avatar .bulb.alt { background: #c96a55; box-shadow: 0 0 4px #e8a08f; animation-delay: 1.2s; }
+    @media (prefers-reduced-motion: reduce) { .avatar .bulb { animation: none; opacity: .85; } }
+  </style>
+<script>(function(){ if (new Date() < new Date(2027, 0, 3)) document.documentElement.classList.add('holiday'); })();</script>
 </head>
 <body>
 
@@ -222,6 +238,7 @@
   </nav>
 
   <header class="hero">
+    <canvas id="snow" class="hol" aria-hidden="true"></canvas>
     <div class="wrap">
       <div class="intro-row"><div class="avatar" role="img" aria-label="Portrait of Ananya Ganguli"></div><p class="eyebrow">B2B marketer and corporate storyteller · Vancouver</p></div>
       <h1>I turn complicated products into <em>stories people act on.</em></h1>
@@ -231,6 +248,7 @@
         <a href="#contact" class="btn btn-ghost">Get in touch</a>
       </div>
       <p class="status"><span class="pill"><span class="dot"></span>Open to content-focused marketing roles</span></p>
+      <p class="hol hol-note">Wrapping up 2026 and ready for the next chapter. Happy holidays!</p>
     </div>
   </header>
 
@@ -594,6 +612,7 @@
     <div class="wrap">
       <h2>Have a story that needs telling?</h2>
       <p>Tell me about your product, your team or the role you're hiring for. I'll bring the questions.</p>
+      <p class="hol hol-note">Happy holidays! Now accepting stories, job offers and cookie recipes.</p>
       <div class="cta">
         <a href="mailto:ana.nh3@gmail.com" class="btn btn-main">Email me</a>
         <a href="https://linkedin.com/in/ananyaganguli" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
@@ -660,5 +679,44 @@
       document.querySelectorAll('details.piece-group[open]').forEach(function (d) { d.removeAttribute('open'); });
     }
   </script>
+<script>
+(function () {
+  if (!document.documentElement.classList.contains('holiday')) return;
+  document.querySelectorAll('.avatar').forEach(function (a) {
+    var r = a.offsetWidth / 2 + 6, n = 18;
+    for (var i = 0; i < n; i++) {
+      var b = document.createElement('span'); b.className = 'bulb' + (i % 2 ? ' alt' : '');
+      b.style.transform = 'rotate(' + (i * 360 / n) + 'deg) translateY(-' + r + 'px)';
+      a.appendChild(b);
+    }
+  });
+})();
+</script>
+<script>
+(function () {
+  if (!document.documentElement.classList.contains('holiday')) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c = document.getElementById('snow'); if (!c || !c.getContext) return;
+  var ctx = c.getContext('2d'), flakes = [], w, h, dpr = window.devicePixelRatio || 1;
+  function size() { var r = c.parentNode.getBoundingClientRect(); w = r.width; h = r.height; c.width = w * dpr; c.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+  function make(top) { return { x: Math.random() * w, y: top ? -10 : Math.random() * h, r: 2 + Math.random() * 3, s: 0.25 + Math.random() * 0.55, d: Math.random() * Math.PI * 2, a: 0.45 + Math.random() * 0.4 }; }
+  size(); var n = Math.round(Math.min(70, w / 16)); for (var i = 0; i < n; i++) flakes.push(make(false));
+  window.addEventListener('resize', size);
+  var visible = true;
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }).observe(c);
+  (function tick() {
+    if (visible) {
+      ctx.clearRect(0, 0, w, h);
+      for (var i = 0; i < flakes.length; i++) {
+        var f = flakes[i]; f.y += f.s; f.d += 0.01; f.x += Math.sin(f.d) * 0.3;
+        if (f.y > h + 10) flakes[i] = make(true);
+        ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fillStyle = i % 4 ? 'rgba(214,150,132,' + f.a + ')' : 'rgba(233,180,76,' + f.a + ')'; ctx.fill();
+      }
+    }
+    requestAnimationFrame(tick);
+  })();
+})();
+</script>
 </body>
 </html>
